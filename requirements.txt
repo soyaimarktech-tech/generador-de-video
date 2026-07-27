@@ -1,0 +1,11 @@
+# Generador de Shorts con IA - dependencias
+# Todo funciona sin claves de pago. Gemini es OPCIONAL (mejora el guion).
+
+edge-tts>=6.1.9          # Voz (Text-To-Speech) - GRATIS, sin clave
+imageio-ffmpeg>=0.5.1    # Binario de ffmpeg empaquetado (no requiere instalarlo aparte)
+requests>=2.31.0         # Descarga de imagenes (Pollinations) y llamadas HTTP
+python-dotenv>=1.0.0     # Cargar variables desde .env
+
+# OPCIONAL: mejor calidad de guion usando Google Gemini (tiene capa gratuita)
+# Descomenta si tienes una API key en https://aistudio.google.com
+# google-generativeai>=0.8.0
